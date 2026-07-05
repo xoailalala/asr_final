@@ -1,0 +1,8 @@
+Flask
+torch
+transformers
+soundfile
+librosa
+groq
+python-dotenv
+openai

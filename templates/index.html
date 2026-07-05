@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cờ Vua Bằng Giọng Nói (Vietnamese Voice Chess)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Cờ Vua Bằng Giọng Nói</h1>
+            <p>Điều khiển bàn cờ bằng cách đọc nước đi (Ví dụ: "Tốt e2 đến e4", "Mã g1 f3")</p>
+        </header>
+
+        <main>
+            <div class="board-section">
+                <div id="board" style="width: 400px"></div>
+                <div class="game-controls">
+                    <button id="startBtn" class="btn primary">Bắt đầu Ván Mới</button>
+                </div>
+            </div>
+
+            <div class="voice-section">
+                <div class="voice-controls">
+                    <button id="micBtn" class="btn mic-btn">
+                        <span class="icon">🎤</span> <span id="micText">Bật Mic & Đọc Nước Đi</span>
+                    </button>
+                    <div id="status" class="status-indicator">Sẵn sàng</div>
+                </div>
+
+                <div class="transcript-container">
+                    <h3>Lịch sử & Nhận dạng:</h3>
+                    <div id="transcript" class="transcript-box"></div>
+                    <div id="error-msg" class="error-text"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

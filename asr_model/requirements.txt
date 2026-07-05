@@ -1,0 +1,9 @@
+torch
+torchaudio
+transformers
+datasets
+jiwer
+evaluate
+librosa
+soundfile
+accelerate
